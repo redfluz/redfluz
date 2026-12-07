@@ -1,16 +1,78 @@
-## Hi there 👋
+# Hi, I'm Redfluz 👋
 
-<!--
-**redfluz/redfluz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer • ERP enthusiast • Open-source builder**
 
-Here are some ideas to get you started:
+I build practical business applications and reusable samples across modern web stacks. My work focuses on simple architectures, useful admin workflows, and projects that are easy to understand, run, and extend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧩 Building ERP-style and business-management applications
+- ⚙️ Exploring Laravel, Next.js, Tailwind CSS, Rust, Go, Kotlin, C#, Swift, and more
+- 🌱 Maintaining a growing collection of CRUD and admin-panel reference projects
+- 🎥 Sharing development content: [YouTube](https://www.youtube.com/channel/UCVKt2pueIv0l724jHKhc3bw)
+
+---
+
+## Redfluz Applications
+
+Free, open-source applications for real-world business workflows.
+
+| Project | Description | Stack |
+|---|---|---|
+| [Redfluz Accounting](https://github.com/redfluz/redfluz-accounting-free) | Self-hosted accounting and business management for finance, sales, purchasing, invoices, quotations, delivery orders, and inventory. | Laravel 13 · Blade |
+| [Redfluz Intranet](https://github.com/redfluz/redfluz-intranet-free) | Team workspace with chat, tasks, leave, claims, attendance, news, and role-based menus. | Laravel · PHP |
+| [Redfluz Field Repair](https://github.com/redfluz/redfluz-field-repair-free) | Field-service workspace for customers, quotations, sales orders, technicians, stock, invoices, and suppliers. | Laravel · PHP |
+
+---
+
+## Modern Admin Panels
+
+Clean admin-panel foundations combining Laravel or Next.js with Tailwind CSS and popular frontend frameworks.
+
+| Project | Technologies |
+|---|---|
+| [Next.js + Kotlin](https://github.com/redfluz/nextjs_kotlin_tailwind_crud-) | Next.js · Kotlin · MariaDB · Tailwind CSS |
+| [Next.js + C#](https://github.com/redfluz/nextjs_csharp_tailwind_crud) | Next.js · C# · MySQL · Tailwind CSS |
+| [Next.js Starter](https://github.com/redfluz/nextjs_default_tailwind_crud-) | Next.js · React · JavaScript · MySQL · Tailwind CSS |
+| [Next.js + Go](https://github.com/redfluz/nextjs_go_tailwind_crud) | Next.js · Go · Tailwind CSS |
+| [Laravel 13 + PHP](https://github.com/redfluz/laravel_13_admin_tailwinds) | Laravel 13 · PHP · SQLite · React · Tailwind CSS |
+| [Laravel 13 + Vue](https://github.com/redfluz/laravel_13_admin_vue_tailwinds) | Laravel 13 · PHP · SQLite · Vue · Tailwind CSS |
+| [Laravel 13 + Svelte](https://github.com/redfluz/laravel_13_admin_svelte_tailwinds-) | Laravel 13 · PHP · SQLite · Svelte · Tailwind CSS |
+| [Laravel 13 + Go](https://github.com/redfluz/laravel_13_admin_tailwinds_go) | Laravel 13 · Go · SQLite · React · Tailwind CSS |
+| [Laravel 13 + Rust](https://github.com/redfluz/laravel_13_admin_tailwinds_rust) | Laravel 13 · Rust · SQLite · React · Tailwind CSS |
+
+---
+
+## CRUD Learning Projects
+
+Small, focused examples that compare CRUD patterns across languages and frameworks.
+
+| Project | Language / Framework |
+|---|---|
+| [Laravel + Rust CRUD](https://github.com/redfluz/laravel_rust_crud) | Laravel · Rust |
+| [Swift CRUD](https://github.com/redfluz/swift_crud) | Swift |
+| [Kotlin + Spring CRUD](https://github.com/redfluz/kotlin_spring_crud) | Kotlin · Spring |
+| [Kotlin + Spring + Hibernate CRUD](https://github.com/redfluz/kotlin_spring_hibernate_crud) | Kotlin · Spring · Hibernate |
+| [Erlang CRUD](https://github.com/redfluz/erlang_crud) | Erlang |
+| [C++ CRUD](https://github.com/redfluz/c_plus_plus_crud) | C++26 |
+| [Ruby CRUD](https://github.com/redfluz/ruby_crud) | Ruby |
+| [Python CRUD](https://github.com/redfluz/python_crud) | Python |
+| [Go CRUD](https://github.com/redfluz/go_crud) | Go |
+| [Rust CRUD](https://github.com/redfluz/rust_crud) | Rust |
+
+---
+
+## What Drives This Work
+
+The goal is to make business software easier to understand and maintain:
+
+- Prefer clear code and practical examples
+- Avoid unnecessary framework and infrastructure complexity
+- Reuse proven table structures and workflows
+- Make each project useful as a starting point—not only a tutorial
+- Build for small businesses, internal teams, and independent developers
+
+## Connect
+
+- 🧑‍💻 GitHub: [@redfluz](https://github.com/redfluz)
+- ▶️ YouTube: [Redfluz](https://www.youtube.com/channel/UCVKt2pueIv0l724jHKhc3bw)
+
+> The current Redfluz portfolio has replaced the legacy framework repository. The previous project remains available at [redfluz/redfluzold](https://github.com/redfluz/redfluzold).
