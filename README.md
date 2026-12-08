@@ -27,12 +27,20 @@ Free, open-source applications for real-world business workflows.
 
 Clean admin-panel foundations combining Laravel or Next.js with Tailwind CSS and popular frontend frameworks.
 
+### Admin Panel - Next.js
+
 | Project | Technologies |
 |---|---|
 | [Next.js + Kotlin](https://github.com/redfluz/nextjs_kotlin_tailwind_crud-) | Next.js · Kotlin · MariaDB · Tailwind CSS |
 | [Next.js + C#](https://github.com/redfluz/nextjs_csharp_tailwind_crud) | Next.js · C# · MySQL · Tailwind CSS |
 | [Next.js Starter](https://github.com/redfluz/nextjs_default_tailwind_crud-) | Next.js · React · JavaScript · MySQL · Tailwind CSS |
 | [Next.js + Go](https://github.com/redfluz/nextjs_go_tailwind_crud) | Next.js · Go · Tailwind CSS |
+| [Next.js + Python](https://github.com/redfluz/nextjs_python_tailwind_crud) | Next.js · Python · FastAPI · MariaDB/MySQL · Tailwind CSS |
+
+### Admin Panel - Laravel
+
+| Project | Technologies |
+|---|---|
 | [Laravel 13 + PHP](https://github.com/redfluz/laravel_13_admin_tailwinds) | Laravel 13 · PHP · SQLite · React · Tailwind CSS |
 | [Laravel 13 + Vue](https://github.com/redfluz/laravel_13_admin_vue_tailwinds) | Laravel 13 · PHP · SQLite · Vue · Tailwind CSS |
 | [Laravel 13 + Svelte](https://github.com/redfluz/laravel_13_admin_svelte_tailwinds-) | Laravel 13 · PHP · SQLite · Svelte · Tailwind CSS |
