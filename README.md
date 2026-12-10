@@ -83,5 +83,3 @@ The goal is to make business software easier to understand and maintain:
 
 - 🧑‍💻 GitHub: [@redfluz](https://github.com/redfluz)
 - ▶️ YouTube: [Redfluz](https://www.youtube.com/channel/UCVKt2pueIv0l724jHKhc3bw)
-
-> The current Redfluz portfolio has replaced the legacy framework repository. The previous project remains available at [redfluz/redfluzold](https://github.com/redfluz/redfluzold).
