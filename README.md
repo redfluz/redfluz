@@ -2,7 +2,7 @@
 
 **Full-stack developer • ERP enthusiast • Open-source builder**
 
-I build practical business applications and reusable samples across modern web stacks. My work focuses on simple architectures, useful admin workflows, and projects that are easy to understand, run, and extend.
+I build practical business applications and reusable samples across modern web stacks. My work focuses on simple architectures, useful admin workflows, and projects that are easy to understand, run, and adapt.
 
 - 🧩 Building ERP-style and business-management applications
 - ⚙️ Exploring Laravel, Next.js, Tailwind CSS, Rust, Go, Kotlin, C#, Swift, and more
@@ -17,9 +17,10 @@ Free, open-source applications for real-world business workflows.
 
 | Project | Description | Stack |
 |---|---|---|
-| [Redfluz Accounting](https://github.com/redfluz/redfluz-accounting-free) | Self-hosted accounting and business management for finance, sales, purchasing, invoices, quotations, delivery orders, and inventory. | Laravel 13 · Blade |
+| [Redfluz Accounting](https://github.com/redfluz/redfluz-accounting-free) | Self-hosted accounting and business management for finance, sales, purchasing, invoices, quotations, delivery orders, and reporting. | Laravel · PHP |
 | [Redfluz Intranet](https://github.com/redfluz/redfluz-intranet-free) | Team workspace with chat, tasks, leave, claims, attendance, news, and role-based menus. | Laravel · PHP |
 | [Redfluz Field Repair](https://github.com/redfluz/redfluz-field-repair-free) | Field-service workspace for customers, quotations, sales orders, technicians, stock, invoices, and suppliers. | Laravel · PHP |
+| [Rebel Northwind](https://github.com/redfluz/rebel-northwind) | Sample master/detail application demonstrating CRUD and charting workflows for tutorial purposes. | C# |
 
 ---
 
