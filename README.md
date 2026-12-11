@@ -67,6 +67,18 @@ Small, focused examples that compare CRUD patterns across languages and framewor
 | [Go CRUD](https://github.com/redfluz/go_crud) | Go |
 | [Rust CRUD](https://github.com/redfluz/rust_crud) | Rust |
 
+
+---
+
+## Refreshed CRUD Samples: SQLite vs. PHP/MySQL
+
+The refreshed versions keep the original CRUD learning goal while replacing the remote PHP-backed database with SQLite stored on-device. They run without a PHP server or API; the React Native tutorial originally used PHP/MySQL, while the Flutter tutorial used a PHP API.
+
+| Project | Current version | Original tutorial |
+|---|---|---|
+| [React Native CRUD (2021)](https://github.com/redfluz/react-native-crud-2021) | Expo SDK 58 · Expo Router · SQLite (`expo-sqlite`) · Android | React Native app backed by PHP/MySQL |
+| [Flutter CRUD Redesign (2021)](https://github.com/redfluz/flutter-crud-redesign-2021) | Flutter 3.50 · Dart 3.14 · SQLite (`sqflite`) · Android / Material | Flutter app backed by a PHP API |
+
 ---
 
 ## What Drives This Work
