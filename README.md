@@ -11,6 +11,19 @@ I build practical business applications and reusable samples across modern web s
 
 ---
 
+## Mobile CRUD Projects
+
+A growing set of native mobile CRUD examples, including refreshed SQLite-based versions and a shared Rust core for Android and iOS. The local-first samples run without a PHP backend or network access.
+
+| Project | What it demonstrates | Technologies |
+|---|---|---|
+| [Android + iOS Rust CRUD](https://github.com/redfluz/android-ios-rust) | Native Android and iOS apps sharing one Rust domain and SQLite CRUD library through UniFFI. | Kotlin · Jetpack Compose · SwiftUI · Rust · UniFFI · SQLite |
+| [Android Kotlin CRUD](https://github.com/redfluz/android-kotlin-crud) | A classic XML-based Android CRUD app refreshed to store data locally. | Kotlin · Android Views/XML · SQLite |
+| [Android Java CRUD](https://github.com/redfluz/android-java-crud) | A Java Android CRUD sample updated from a PHP/MySQL API to on-device storage. | Java · Android · SQLite |
+| [SwiftUI iOS CRUD](https://github.com/redfluz/swiftui-ios-15-crud-beautify) | A refreshed SwiftUI sample with modern navigation and a local SQLite store. | Swift · SwiftUI · SQLite · iOS 17+ |
+
+---
+
 ## Redfluz Applications
 
 Free, open-source applications for real-world business workflows.
