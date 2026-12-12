@@ -13,14 +13,16 @@ I build practical business applications and reusable samples across modern web s
 
 ## Mobile CRUD Projects
 
-A growing set of native mobile CRUD examples, including refreshed SQLite-based versions and a shared Rust core for Android and iOS. The local-first samples run without a PHP backend or network access.
+A growing collection of mobile CRUD samples, including refreshed SQLite-based versions, native Android and iOS apps, and a shared Rust core. The local-first projects run without a PHP backend or network access.
 
-| Project | What it demonstrates | Technologies |
+| Project | Current version | Original project / approach |
 |---|---|---|
-| [Android + iOS Rust CRUD](https://github.com/redfluz/android-ios-rust) | Native Android and iOS apps sharing one Rust domain and SQLite CRUD library through UniFFI. | Kotlin · Jetpack Compose · SwiftUI · Rust · UniFFI · SQLite |
-| [Android Kotlin CRUD](https://github.com/redfluz/android-kotlin-crud) | A classic XML-based Android CRUD app refreshed to store data locally. | Kotlin · Android Views/XML · SQLite |
-| [Android Java CRUD](https://github.com/redfluz/android-java-crud) | A Java Android CRUD sample updated from a PHP/MySQL API to on-device storage. | Java · Android · SQLite |
-| [SwiftUI iOS CRUD](https://github.com/redfluz/swiftui-ios-15-crud-beautify) | A refreshed SwiftUI sample with modern navigation and a local SQLite store. | Swift · SwiftUI · SQLite · iOS 17+ |
+| [React Native CRUD (2021)](https://github.com/redfluz/react-native-crud-2021) | Expo SDK 58 · Expo Router · SQLite (`expo-sqlite`) · Android | React Native app backed by PHP/MySQL |
+| [Flutter CRUD Redesign (2021)](https://github.com/redfluz/flutter-crud-redesign-2021) | Flutter 3.50 · Dart 3.14 · SQLite (`sqflite`) · Android / Material | Flutter app backed by a PHP API |
+| [Android Kotlin CRUD](https://github.com/redfluz/android-kotlin-crud) | Kotlin · Android Views/XML · SQLite | Classic XML-based Android CRUD sample, now using local storage |
+| [Android Java CRUD](https://github.com/redfluz/android-java-crud) | Java · Android · SQLite | Android CRUD app backed by a PHP/MySQL API |
+| [SwiftUI iOS CRUD](https://github.com/redfluz/swiftui-ios-15-crud-beautify) | Swift · SwiftUI · SQLite · iOS 17+ | SwiftUI CRUD sample originally targeting iOS 15 |
+| [Android + iOS Rust CRUD](https://github.com/redfluz/android-ios-rust) | Kotlin · Jetpack Compose · SwiftUI · Rust · UniFFI · SQLite | Native Android and iOS apps sharing one Rust CRUD core |
 
 ---
 
@@ -80,17 +82,6 @@ Small, focused examples that compare CRUD patterns across languages and framewor
 | [Go CRUD](https://github.com/redfluz/go_crud) | Go |
 | [Rust CRUD](https://github.com/redfluz/rust_crud) | Rust |
 
-
----
-
-## Refreshed CRUD Samples: SQLite vs. PHP/MySQL
-
-The refreshed versions keep the original CRUD learning goal while replacing the remote PHP-backed database with SQLite stored on-device. They run without a PHP server or API; the React Native tutorial originally used PHP/MySQL, while the Flutter tutorial used a PHP API.
-
-| Project | Current version | Original tutorial |
-|---|---|---|
-| [React Native CRUD (2021)](https://github.com/redfluz/react-native-crud-2021) | Expo SDK 58 · Expo Router · SQLite (`expo-sqlite`) · Android | React Native app backed by PHP/MySQL |
-| [Flutter CRUD Redesign (2021)](https://github.com/redfluz/flutter-crud-redesign-2021) | Flutter 3.50 · Dart 3.14 · SQLite (`sqflite`) · Android / Material | Flutter app backed by a PHP API |
 
 ---
 
