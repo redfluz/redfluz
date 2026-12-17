@@ -83,6 +83,8 @@ Small, focused examples that compare CRUD patterns across languages and framewor
 | [Rust CRUD](https://github.com/redfluz/rust_crud) | Rust |
 | [Node.js + MariaDB CRUD API](https://github.com/redfluz/nodejs-mariadb-crud-2021) | Node.js · Express · MariaDB · REST API |
 | [Node.js CRUD with Tailwind](https://github.com/redfluz/nodejs-express-mariadb-ejs-bootstrap-2021) | Node.js · Express · MariaDB · EJS · Tailwind CSS |
+| [ASP.NET Core + C# + MariaDB CRUD](https://github.com/redfluz/asp.net-csharp-crud-mysql-no-entity) | ASP.NET Core MVC · C# · .NET 11 · ADO.NET · MariaDB · No Entity Framework |
+| [SPA-MJJM](https://github.com/redfluz/SPA-MJJM) | MJJM: MariaDB · Java · JSP · jQuery · Tomcat |
 
 
 ---
