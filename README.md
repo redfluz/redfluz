@@ -81,6 +81,8 @@ Small, focused examples that compare CRUD patterns across languages and framewor
 | [Python CRUD](https://github.com/redfluz/python_crud) | Python |
 | [Go CRUD](https://github.com/redfluz/go_crud) | Go |
 | [Rust CRUD](https://github.com/redfluz/rust_crud) | Rust |
+| [Node.js + MariaDB CRUD API](https://github.com/redfluz/nodejs-mariadb-crud-2021) | Node.js · Express · MariaDB · REST API |
+| [Node.js CRUD with Tailwind](https://github.com/redfluz/nodejs-express-mariadb-ejs-bootstrap-2021) | Node.js · Express · MariaDB · EJS · Tailwind CSS |
 
 
 ---
